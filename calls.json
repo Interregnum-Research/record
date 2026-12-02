@@ -1348,11 +1348,15 @@
  "no_new_trade_2026-11-25": "Wednesday: no new trade proposed. Reason (one line): the day's two trend candidates (the distribution line in data-centre credit after MUFG's 70-90% sell-down and the failed ING auction; the CY2028 Medicare Advantage Star-bonus cut with its AI-ready prior-auth pipe) have no listed instrument at 70% inside a dated window: the Star cut lands in CY2028 payments after a final rule about April 2027, and the credit chain's print is a bilateral loan price nobody publishes. SHORTS COUNT: if the engine were short it would be ANT (Nasdaq) at 1.25%, stop 15%, by 18 Dec (the stabilisation and greenshoe window), on the thesis that the first close below the $83 offer with the greenshoe already exercised leaves index inclusion (MSCI 30 Nov) as the only scheduled buyer before the 15 Dec lock-up release; held as the Thursday scenario candidate (T65 fired on 24 Nov), not taken today.",
  "no_new_trade_2026-11-26": "not applicable (Thursday): S15 proposed as a scenario",
  "no_new_trade_2026-11-27": "Friday: no new trade proposed. Reason (one line): the Thursday best trade (S15) was proposed yesterday and entered today; the day's trend candidates (CoreWeave's two-price stack, Meta's blocked equity channel, the Spanish quota, the non-hiring ledger) carry no listed instrument at 70% inside a dated window that the book does not already hold or that is not an unsecured bond the paper book cannot trade; SHORTS COUNT: the engine would be short CoreWeave's unsecured 2031 notes only, not the equity, which the book has no way to hold, so it records the view as PM-2026-11-03 (a private-markets call on the retail private-credit tender) and the 1 Dec review of S15's size instead.",
+ "no_new_trade_2026-12-01": "The morning run makes no trade (overrides s.11): System 2 calls are the evening desk's; regime at the 30 Nov close RISK-OFF (S&P 500 7,344.73 below its 200-day average 7,356.83 and 50-day 7,589.61; VIX 21.04 on 1 Dec pre-open)",
+ "no_new_trade_2026-12-02": "The morning run makes no trade (overrides s.11): System 2 calls are the evening desk's; the 1 Dec desk set the regime NEUTRAL (S&P 500 7,404.20 above its 200-day 7,359.67, below its 50-day 7,582.40; VIX 19.26; breadth 62.6%) and made no call; no E1 signal (no name +12% vs the S&P on an 8-K item 2.02); no bear phase. Thesis book: no thesis made in the December window (AGX and POWL screened; see the record).",
  "polymarket_2026-11-23": "23 Nov 14:10 UTC: Fed December +25bp 92.5%, no change 4.05%, +50bp 2.35%, -25bp 0.45%; January 2027 +25bp 53.5%; Anthropic .75tn by 31 Dec 23.5%; ANT below its IPO price by 23 Nov 4%",
  "polymarket_2026-11-24": "24 Nov 13:52 UTC: Fed December +25bp 93.5%, no change 3.8%, +50bp 2.65%, -25bp 0.25%; January 2027 -25bp 1.2%; Huang resignation or removal again by 31 Dec 6.6%, by 31 Mar 2027 13.5%; new Nvidia CEO named by 31 Dec 0.05%; Nvidia largest company by market cap on 31 Dec 14.15%; ANT-below-IPO market not in the top 200 by volume.",
  "polymarket_2026-11-25": "25 Nov 14:00 UTC: Fed December +25bp 93.5%, no change 3.6%, +50bp 2.85%, -25bp 0.25%; January 2027 +25bp 54.5%; another hike in 2026 95.55%; Huang resignation or removal again by 31 Dec 5.15%, by 31 Dec 2027 26.5%; Anthropic close below its IPO price by 25 Nov 99.95% (resolved by the 24 Nov close of $81.91); Spain: Feijoo next prime minister 88.5%, Sanchez 11.6%, Abascal 0.45%",
  "polymarket_2026-11-26": "26 Nov ~14:05 UTC: December FOMC +25bp 93.5%, no change 3.85%, +50bp 2.15%; Spain next prime minister: Feijoo 87.5%, Sanchez 11.75%; Huang testifies before Congress by 31 Dec 92.5%; Huang resignation or removal again by 31 Dec 5.25%, by 31 Mar 2027 16.5%",
  "polymarket_2026-11-27": "27 Nov 14:35 UTC (gamma API): December FOMC +25bp 94.5%, no change 3.6%, +50bp or more 2.05%, -25bp 0.25%; Spain next prime minister: Feijoo 89.5%, Sanchez 10.8%, Abascal 0.15%; Jensen Huang resignation or removal again by 31 Dec 6.05%",
+ "polymarket_2026-12-01": "1 Dec 13:50 UTC (gamma API): December FOMC +25bp 95.15%, +50bp or more 2.85%, no change 1.75%, -25bp 0.15%; Spain next prime minister: Feijoo 97.65%, Sanchez 0.25%; Jensen Huang resignation or removal again by 31 Dec 5.05%; another Nvidia board member resignation or removal by 31 Dec 29.5%",
+ "polymarket_2026-12-02": "2 Dec ~14:10 UTC (gamma API): December FOMC +25bp 94.75%, +50bp or more 3.8%, no change 1.35%, -25bp 0.05%; January 2027 +25bp 63.5%, no change 34.5%; another hike in 2026 98.25%; Jensen Huang resignation or removal again by 31 Dec 4.85%, by 31 Mar 2027 15.5%; Anthropic bankruptcy by 31 Dec 2027 9.5%",
  "positioning_2026-11-23": {
   "ai_basket_5d": -13.71,
   "ai_basket_dd20": -19.13,
@@ -1484,6 +1488,26 @@
    "WIT": -0.08
   }
  },
+ "positioning_2026-12-01": {
+  "ai_basket_5d": 9.44,
+  "ai_basket_dd20": -6.85,
+  "ai_basket_index_30nov_close": 91.728,
+  "binaries_next_5_trading_days": "Senate Banking hearing with Jen-Hsun Huang 3 Dec; CoreWeave Meta-collateral loan commitments 3 Dec; Nvidia 10-Q statutory deadline ~4 Dec; ISO-NE ER27-484 comments 4 Dec; Delhi HC Rekha Gupta v. AAP 4 Dec; Eurostat Q3 detail 5 Dec; FERC PJM large-load comments 7 Dec; Character.AI sale hearing 7-8 Dec (4 inside five trading days; the 9 Dec FOMC and BRA fall on the sixth)",
+  "high_corr_share": 0,
+  "note": "no System 1 position (retired 30 Nov); System 2 open calls: none (evening desk 30 Nov: RISK-OFF); the known-binary rule has nothing to act on",
+  "open_positions": 0
+ },
+ "positioning_2026-12-02": {
+  "ai_basket_5d": 2.45,
+  "ai_basket_dd20": -5.26,
+  "ai_basket_index_1dec_close": 93.294,
+  "as_of": "2026-12-01 close (2 Dec run)",
+  "binaries_next_5_trading_days": "Senate Banking (Huang) 3 Dec; CoreWeave loan commitments 3 Dec; Nvidia 10-Q ~4 Dec; Amazon convert settles 4 Dec; ISO-NE ER27-484 comments 4 Dec; Delhi HC 4 Dec; Eurostat Q3 detail 5 Dec; FERC PJM/MISO comments 7 Dec; Character.AI sale hearing 7-8 Dec; FOMC 9 Dec (fifth day)",
+  "high_corr_share": 0,
+  "open_legs": 0,
+  "spx_index_1dec_close": 96.917,
+  "tnx_feed": "5.054% at the 1 Dec close; 5.068% pre-open 2 Dec (T06 line crossed on the feed; DGS10 confirmation pending)"
+ },
  "system2_evening_2026-11-30": {
   "breadth": "not computed (no universe)",
   "new_calls": "none: RISK-OFF (S&P 500 below its 200-day average), R1 bars new calls; screen not built",
@@ -1497,6 +1521,24 @@
   "version": "v2.0",
   "vix_close": 21.96
  },
+ "system2_evening_2026-12-01": {
+  "bear_phase": false,
+  "best_candidate": "LH (Labcorp), full screen pass, 6-month relative strength +47.0 pts vs S&P 500; failed at R1 (regime NEUTRAL)",
+  "breadth_pct_above_50d": 62.6,
+  "new_calls": "none: NEUTRAL (S&P 500 below its 50-day average) bars V calls under R1; no bear phase (S&P above a rising 200-day), so no B1 calls despite RSI(2) above 90 on SPY 92.2, QQQ 91.1, IWM 93.2",
+  "open_b1_calls": 0,
+  "open_v_calls": 0,
+  "orders_filled_or_voided": "none (no orders placed 30 Nov)",
+  "regime": "NEUTRAL",
+  "screen": "engine/screen_2026-12-01 (12 full-pass longs)",
+  "spx_close": 7404.2,
+  "spx_ma200": 7359.67,
+  "spx_ma200_20d_ago": 7312.74,
+  "spx_ma50": 7582.4,
+  "stop_moves": "none",
+  "version": "v2.1",
+  "vix_close": 19.26
+ },
  "system2_regime_note_2026-11-30": {
   "note": "200-day needs a 1y pull; the evening desk computes R1",
   "spx_last": 7347.490234375,
@@ -1507,16 +1549,5 @@
   "date": "2026-11-30",
   "note": "Every open or waiting System 1 call (S02, S04, S07, S09, S13, S14, S15) closed at the 30 Nov open; S10 and S11 cancelled with no score (overrides s.8, Ugo, 27 Nov). System 1 is a closed archive; no System 1 call is ever reopened. System 2 calls (V001...) are made by the evening trade desk from 30 Nov and live here with system \"2\"."
  },
- "weekly_best_trade_2026-11-26": "S15 (short ANT into the lock-up): scenario (half size), pre-event halved; the 25 Nov 'no new trade' reason named it",
- "polymarket_2026-12-01": "1 Dec 13:50 UTC (gamma API): December FOMC +25bp 95.15%, +50bp or more 2.85%, no change 1.75%, -25bp 0.15%; Spain next prime minister: Feijoo 97.65%, Sanchez 0.25%; Jensen Huang resignation or removal again by 31 Dec 5.05%; another Nvidia board member resignation or removal by 31 Dec 29.5%",
- "positioning_2026-12-01": {
-  "ai_basket_index_30nov_close": 91.728,
-  "ai_basket_dd20": -6.85,
-  "ai_basket_5d": 9.44,
-  "high_corr_share": 0,
-  "binaries_next_5_trading_days": "Senate Banking hearing with Jen-Hsun Huang 3 Dec; CoreWeave Meta-collateral loan commitments 3 Dec; Nvidia 10-Q statutory deadline ~4 Dec; ISO-NE ER27-484 comments 4 Dec; Delhi HC Rekha Gupta v. AAP 4 Dec; Eurostat Q3 detail 5 Dec; FERC PJM large-load comments 7 Dec; Character.AI sale hearing 7-8 Dec (4 inside five trading days; the 9 Dec FOMC and BRA fall on the sixth)",
-  "open_positions": 0,
-  "note": "no System 1 position (retired 30 Nov); System 2 open calls: none (evening desk 30 Nov: RISK-OFF); the known-binary rule has nothing to act on"
- },
- "no_new_trade_2026-12-01": "The morning run makes no trade (overrides s.11): System 2 calls are the evening desk's; regime at the 30 Nov close RISK-OFF (S&P 500 7,344.73 below its 200-day average 7,356.83 and 50-day 7,589.61; VIX 21.04 on 1 Dec pre-open)"
+ "weekly_best_trade_2026-11-26": "S15 (short ANT into the lock-up): scenario (half size), pre-event halved; the 25 Nov 'no new trade' reason named it"
 }
