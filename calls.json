@@ -1539,6 +1539,33 @@
   "version": "v2.1",
   "vix_close": 19.26
  },
+ "system2_evening_2026-12-02": {
+  "b1": "none: no bear phase (S&P above a rising 200-day), so IWM's RSI(2) of 96.0 is not a signal",
+  "bear_phase": false,
+  "breadth_pct_above_50d": 63.9,
+  "breadth_priced": "501 of 503",
+  "e1_filter": "open",
+  "e1_scan": "claude/e1-detection-script.md run as written on 2026-12-02 over engine/universe (503 names): no name rose 12% or more above the S&P 500 (S&P -0.04%); no jumps to log; E1 calls this week: 0 of 3",
+  "new_calls": "none",
+  "open_calls": 0,
+  "order_sheet": "OS-261202",
+  "orders_filled_or_voided": "none (no orders placed 1 Dec)",
+  "regime": "NEUTRAL",
+  "rsi2": {
+   "IWM": 96,
+   "QQQ": 68.8,
+   "SPY": 89.7
+  },
+  "screen_used": "engine/screen_2026-12-01",
+  "spx_close": 7401.26,
+  "spx_ma200": 7362.46,
+  "spx_ma200_20d_ago": 7315.89,
+  "spx_ma50": 7575.13,
+  "stop_moves": "none",
+  "v": "none: NEUTRAL (S&P below its 50-day) bars V calls under R1; no researcher launched",
+  "version": "v2.3",
+  "vix_close": 18.38
+ },
  "system2_regime_note_2026-11-30": {
   "note": "200-day needs a 1y pull; the evening desk computes R1",
   "spx_last": 7347.490234375,

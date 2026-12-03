@@ -291,12 +291,22 @@
  },
  {
   "date": "2026-12-02",
-  "sha256": "02d4f7892c9c52e3f5655144c61ad20d3f584715833b0951fb0d41dea7624eb4",
   "files": [
    "calls.json",
    "record.md",
    "scorecard.csv"
   ],
-  "note": "calls.json as JSON indented by one space with a trailing newline, record.md as its markdown text with a trailing newline (the 23 Oct-30 Nov daily marks moved to record_archive_2026-10-11.md, published beside it), scorecard.csv as the CSV text (unchanged from 30 Nov; no call closed); the same bytes are prepared for github.com/Interregnum-Research/record (2 Dec run)."
+  "note": "calls.json as JSON indented by one space with a trailing newline, record.md as its markdown text with a trailing newline (the 23 Oct-30 Nov daily marks moved to record_archive_2026-10-11.md, published beside it), scorecard.csv as the CSV text (unchanged from 30 Nov; no call closed); the same bytes are prepared for github.com/Interregnum-Research/record (2 Dec run).",
+  "sha256": "02d4f7892c9c52e3f5655144c61ad20d3f584715833b0951fb0d41dea7624eb4"
+ },
+ {
+  "date": "2026-12-03",
+  "sha256": "73254ed1ae6d12e19048485c13c18b7455abd858c568e34a06754e38a9687960",
+  "files": [
+   "calls.json",
+   "record.md",
+   "scorecard.csv"
+  ],
+  "note": "calls.json as JSON indented by one space with a trailing newline (engine/calls as left by the 2 Dec evening desk; unchanged by the morning run), record.md as its markdown text with a trailing newline (the 23 Oct-30 Nov daily marks sit in record_archive_2026-10-11.md), scorecard.csv as the CSV text (unchanged from 30 Nov; no call closed); the same bytes are prepared for github.com/Interregnum-Research/record (3 Dec run)."
  }
 ]
