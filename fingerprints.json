@@ -311,12 +311,22 @@
  },
  {
   "date": "2026-12-04",
-  "sha256": "98dbd54c240eb083a6840e1ef9c1fdf7a9662eafb775cba56d755effde781fff",
   "files": [
    "calls.json",
    "record.md",
    "scorecard.csv"
   ],
-  "note": "calls.json as JSON indented by one space with a trailing newline (engine/calls v37: the 3 Dec evening desk's state plus the 4 Dec morning run's no_new_trade, polymarket and positioning keys), record.md as its markdown text with a trailing newline (the 23 Oct-30 Nov daily marks sit in record_archive_2026-10-11.md), scorecard.csv as the CSV text (unchanged from 30 Nov; no call closed); the same bytes are prepared for github.com/Interregnum-Research/record (4 Dec run)."
+  "note": "calls.json as JSON indented by one space with a trailing newline (engine/calls v37: the 3 Dec evening desk's state plus the 4 Dec morning run's no_new_trade, polymarket and positioning keys), record.md as its markdown text with a trailing newline (the 23 Oct-30 Nov daily marks sit in record_archive_2026-10-11.md), scorecard.csv as the CSV text (unchanged from 30 Nov; no call closed); the same bytes are prepared for github.com/Interregnum-Research/record (4 Dec run).",
+  "sha256": "98dbd54c240eb083a6840e1ef9c1fdf7a9662eafb775cba56d755effde781fff"
+ },
+ {
+  "date": "2026-12-07",
+  "sha256": "4e813dfbe11a3574b18259dfb5937d02f70c4946ff1179de3b296144198b4478",
+  "files": [
+   "calls.json",
+   "record.md",
+   "scorecard.csv"
+  ],
+  "note": "calls.json as JSON indented by one space with a trailing newline (engine/calls: the 4 Dec state plus the 7 Dec system2_retired, polymarket and positioning keys), record.md as its markdown text with a trailing newline (the System 2 section replaced by the retirement line; L-2026-11-18 FAILED; PM-2026-12-02 added; the 7 Dec mark), scorecard.csv as the CSV text (unchanged from 30 Nov); the same bytes are prepared for github.com/Interregnum-Research/record (7 Dec run)."
  }
 ]

@@ -1616,5 +1616,33 @@
   "kind": "WATCH",
   "position": "none, not even scenario size (s.7)",
   "would_pass_if": "R1 turns RISK-ON (S&P 500 closes above its 50-day, about 7,569 on 3 Dec, with breadth above 50% and VIX below 20) while LH still passes the screen, then Step C legs and Step D gates"
+ },
+ "system2_retired": {
+  "date": "2026-12-04",
+  "recorded": "2026-12-07",
+  "note": "System 2 retired by the editor on 4 Dec 2026 before any call was made (overrides s.17); the evening trade desk is switched off; no V, B or E id was ever used; the morning run makes, marks and manages no trade."
+ },
+ "polymarket_2026-12-07": "7 Dec ~13:40 UTC (gamma API): December FOMC +25bp 97.05%, +50bp or more 1.1%, no change 1.4%, -25bp 0.35%; another hike in 2026 98.65%; Jensen Huang resignation or removal again by 31 Dec 9.95%",
+ "positioning_2026-12-07": {
+  "as_of_close": "2026-12-04",
+  "ai_basket_index": 87.394,
+  "basket_day_pct": -4.69,
+  "basket_drawdown_20d_pct": -10.58,
+  "basket_5d_pct": -2.38,
+  "spx_index": 95.515,
+  "legs_corr_to_basket": "none (no position)",
+  "share_gross_above_0.7_corr": 0,
+  "binaries_next_5_days": [
+   "BLS productivity revision 8 Dec",
+   "FOMC 8-9 Dec",
+   "Nvidia 10-Q by 9 Dec",
+   "PJM BRA opens 9 Dec",
+   "CoreWeave settlement 9 Dec",
+   "ERCOT Batch Zero ~10 Dec",
+   "DfE and Ofqual 10 Dec",
+   "Character.AI status conference 10 Dec",
+   "US funding deadline 11 Dec",
+   "Korea suneung scores 11 Dec"
+  ]
  }
 }
