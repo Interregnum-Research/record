@@ -1351,6 +1351,7 @@
  "no_new_trade_2026-12-01": "The morning run makes no trade (overrides s.11): System 2 calls are the evening desk's; regime at the 30 Nov close RISK-OFF (S&P 500 7,344.73 below its 200-day average 7,356.83 and 50-day 7,589.61; VIX 21.04 on 1 Dec pre-open)",
  "no_new_trade_2026-12-02": "The morning run makes no trade (overrides s.11): System 2 calls are the evening desk's; the 1 Dec desk set the regime NEUTRAL (S&P 500 7,404.20 above its 200-day 7,359.67, below its 50-day 7,582.40; VIX 19.26; breadth 62.6%) and made no call; no E1 signal (no name +12% vs the S&P on an 8-K item 2.02); no bear phase. Thesis book: no thesis made in the December window (AGX and POWL screened; see the record).",
  "no_new_trade_2026-12-04": "The morning run makes no trade (overrides s.11): System 2 calls are the evening desk's; the 3 Dec desk set the regime NEUTRAL (S&P 500 7,405.98 above its 200-day 7,365.08, below its 50-day 7,569.13; VIX 18.46; breadth 64.1%), found four +12% jumps (BIIB, FFIV, PANW, CRWD) with no 8-K item 2.02 in the window (logged, not traded), no bear phase, and recorded the Thursday best candidate as WATCH W-2026-12-03 (Labcorp, failed R1); order sheet OS-261203: no new orders, no stop changes",
+ "no_new_trade_2026-12-08": "System 2 retired 4 Dec (overrides s.17); no trade is made, marked or reported; the paper book is all cash",
  "polymarket_2026-11-23": "23 Nov 14:10 UTC: Fed December +25bp 92.5%, no change 4.05%, +50bp 2.35%, -25bp 0.45%; January 2027 +25bp 53.5%; Anthropic .75tn by 31 Dec 23.5%; ANT below its IPO price by 23 Nov 4%",
  "polymarket_2026-11-24": "24 Nov 13:52 UTC: Fed December +25bp 93.5%, no change 3.8%, +50bp 2.65%, -25bp 0.25%; January 2027 -25bp 1.2%; Huang resignation or removal again by 31 Dec 6.6%, by 31 Mar 2027 13.5%; new Nvidia CEO named by 31 Dec 0.05%; Nvidia largest company by market cap on 31 Dec 14.15%; ANT-below-IPO market not in the top 200 by volume.",
  "polymarket_2026-11-25": "25 Nov 14:00 UTC: Fed December +25bp 93.5%, no change 3.6%, +50bp 2.85%, -25bp 0.25%; January 2027 +25bp 54.5%; another hike in 2026 95.55%; Huang resignation or removal again by 31 Dec 5.15%, by 31 Dec 2027 26.5%; Anthropic close below its IPO price by 25 Nov 99.95% (resolved by the 24 Nov close of $81.91); Spain: Feijoo next prime minister 88.5%, Sanchez 11.6%, Abascal 0.45%",
@@ -1359,6 +1360,20 @@
  "polymarket_2026-12-01": "1 Dec 13:50 UTC (gamma API): December FOMC +25bp 95.15%, +50bp or more 2.85%, no change 1.75%, -25bp 0.15%; Spain next prime minister: Feijoo 97.65%, Sanchez 0.25%; Jensen Huang resignation or removal again by 31 Dec 5.05%; another Nvidia board member resignation or removal by 31 Dec 29.5%",
  "polymarket_2026-12-02": "2 Dec ~14:10 UTC (gamma API): December FOMC +25bp 94.75%, +50bp or more 3.8%, no change 1.35%, -25bp 0.05%; January 2027 +25bp 63.5%, no change 34.5%; another hike in 2026 98.25%; Jensen Huang resignation or removal again by 31 Dec 4.85%, by 31 Mar 2027 15.5%; Anthropic bankruptcy by 31 Dec 2027 9.5%",
  "polymarket_2026-12-04": "4 Dec ~14:05 UTC (gamma API): December FOMC +25bp 96.6%, +50bp or more 1.4%, no change 1.85%, -25bp 0.15%; another hike in 2026 98.1%; January 2027 +25bp 58.5%, no change 37.5%; Jensen Huang resignation or removal again by 31 Dec 9.45%, by 31 Mar 2027 28.5%, by 31 Dec 2027 37.5%; Huang arrested by 31 Dec 9.95%; Lutnick out as Commerce Secretary by 31 Dec 14.5%",
+ "polymarket_2026-12-07": "7 Dec ~13:40 UTC (gamma API): December FOMC +25bp 97.05%, +50bp or more 1.1%, no change 1.4%, -25bp 0.35%; another hike in 2026 98.65%; Jensen Huang resignation or removal again by 31 Dec 9.95%",
+ "polymarket_2026-12-08": {
+  "another_hike_in_2026": 0.9865,
+  "fed_december": {
+   "+25bp": 0.9765,
+   "+50bp_or_more": 0.0075,
+   "-25bp": 0.0015,
+   "no_change": 0.0125
+  },
+  "huang_out_again_by_2026-12-31": 0.1145,
+  "huang_out_again_by_2027-03-31": 0.335,
+  "read_at": "2026-12-08T14:05Z",
+  "source": "gamma-api.polymarket.com/markets?closed=false&limit=200&order=volume24hr"
+ },
  "positioning_2026-11-23": {
   "ai_basket_5d": -13.71,
   "ai_basket_dd20": -19.13,
@@ -1511,6 +1526,28 @@
   "tnx_feed": "5.054% at the 1 Dec close; 5.068% pre-open 2 Dec (T06 line crossed on the feed; DGS10 confirmation pending)"
  },
  "positioning_2026-12-04": "{\"ai_basket_5d\": 5.01, \"ai_basket_dd20\": -6.58, \"as_of\": \"2026-12-03 close (4 Dec run)\", \"binaries\": \"Character.AI delay hearing 4 Dec 10:30 ET; Nvidia 10-Q statutory deadline 4 Dec (NT 10-Q 7 Dec, extended 9 Dec); Amazon convert settlement 4 Dec; BLS employment 4 Dec (out: -6k, 4.0%); Eurostat Q3 detail 5 Dec; FERC PJM ER27-522/MISO ER27-527/NYISO ER27-529 comments 7 Dec; Treasury COINS comments 7 Dec; FAB assembly 7 Dec; Character.AI sale hearing 7-8 Dec (may move to the week of 14 Dec); BLS Q3 productivity revision 8 Dec; FOMC 8-9 Dec; PJM BRA opens 9 Dec; ERCOT Batch Zero, DfE and Ofqual statistics 10 Dec (the FOMC and the auction fall on the fourth and fifth trading days from 3 Dec: 4, 7, 8, 9, 10)\", \"high_corr_share\": 0}",
+ "positioning_2026-12-07": {
+  "ai_basket_index": 87.394,
+  "as_of_close": "2026-12-04",
+  "basket_5d_pct": -2.38,
+  "basket_day_pct": -4.69,
+  "basket_drawdown_20d_pct": -10.58,
+  "binaries_next_5_days": [
+   "BLS productivity revision 8 Dec",
+   "FOMC 8-9 Dec",
+   "Nvidia 10-Q by 9 Dec",
+   "PJM BRA opens 9 Dec",
+   "CoreWeave settlement 9 Dec",
+   "ERCOT Batch Zero ~10 Dec",
+   "DfE and Ofqual 10 Dec",
+   "Character.AI status conference 10 Dec",
+   "US funding deadline 11 Dec",
+   "Korea suneung scores 11 Dec"
+  ],
+  "legs_corr_to_basket": "none (no position)",
+  "share_gross_above_0.7_corr": 0,
+  "spx_index": 95.515
+ },
  "system2_evening_2026-11-30": {
   "breadth": "not computed (no universe)",
   "new_calls": "none: RISK-OFF (S&P 500 below its 200-day average), R1 bars new calls; screen not built",
@@ -1602,6 +1639,11 @@
   "spx_ma50": 7589.6612109375,
   "vix": 23.709999084472656
  },
+ "system2_retired": {
+  "date": "2026-12-04",
+  "note": "System 2 retired by the editor on 4 Dec 2026 before any call was made (overrides s.17); the evening trade desk is switched off; no V, B or E id was ever used; the morning run makes, marks and manages no trade.",
+  "recorded": "2026-12-07"
+ },
  "system_1_retired": {
   "date": "2026-11-30",
   "note": "Every open or waiting System 1 call (S02, S04, S07, S09, S13, S14, S15) closed at the 30 Nov open; S10 and S11 cancelled with no score (overrides s.8, Ugo, 27 Nov). System 1 is a closed archive; no System 1 call is ever reopened. System 2 calls (V001...) are made by the evening trade desk from 30 Nov and live here with system \"2\"."
@@ -1616,33 +1658,5 @@
   "kind": "WATCH",
   "position": "none, not even scenario size (s.7)",
   "would_pass_if": "R1 turns RISK-ON (S&P 500 closes above its 50-day, about 7,569 on 3 Dec, with breadth above 50% and VIX below 20) while LH still passes the screen, then Step C legs and Step D gates"
- },
- "system2_retired": {
-  "date": "2026-12-04",
-  "recorded": "2026-12-07",
-  "note": "System 2 retired by the editor on 4 Dec 2026 before any call was made (overrides s.17); the evening trade desk is switched off; no V, B or E id was ever used; the morning run makes, marks and manages no trade."
- },
- "polymarket_2026-12-07": "7 Dec ~13:40 UTC (gamma API): December FOMC +25bp 97.05%, +50bp or more 1.1%, no change 1.4%, -25bp 0.35%; another hike in 2026 98.65%; Jensen Huang resignation or removal again by 31 Dec 9.95%",
- "positioning_2026-12-07": {
-  "as_of_close": "2026-12-04",
-  "ai_basket_index": 87.394,
-  "basket_day_pct": -4.69,
-  "basket_drawdown_20d_pct": -10.58,
-  "basket_5d_pct": -2.38,
-  "spx_index": 95.515,
-  "legs_corr_to_basket": "none (no position)",
-  "share_gross_above_0.7_corr": 0,
-  "binaries_next_5_days": [
-   "BLS productivity revision 8 Dec",
-   "FOMC 8-9 Dec",
-   "Nvidia 10-Q by 9 Dec",
-   "PJM BRA opens 9 Dec",
-   "CoreWeave settlement 9 Dec",
-   "ERCOT Batch Zero ~10 Dec",
-   "DfE and Ofqual 10 Dec",
-   "Character.AI status conference 10 Dec",
-   "US funding deadline 11 Dec",
-   "Korea suneung scores 11 Dec"
-  ]
  }
 }
