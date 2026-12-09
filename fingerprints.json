@@ -338,5 +338,14 @@
    "scorecard.csv"
   ],
   "note": "calls.json as JSON indented by one space, keys sorted (the store returns keys sorted; from this run the string is built with sort_keys so it can be rebuilt from engine/calls byte for byte), with a trailing newline (engine/calls: the 7 Dec state plus the 8 Dec polymarket and no_new_trade keys); record.md as its markdown text with a trailing newline (L-2026-11-19 VOID, L-2026-11-20 and L-2026-11-21 HELD; the 8 Dec mark; four corrections); scorecard.csv unchanged from 30 Nov; the same bytes are prepared for github.com/Interregnum-Research/record (8 Dec run)."
+ },
+ {
+  "date": "2026-12-09",
+  "sha256": "4b8296cd55deb20eafe8c1922b4b4759d3f49fb62b836eefa94d86fa8f8d1f1e",
+  "files": [
+   "calls.json",
+   "record.md",
+   "scorecard.csv"
+  ]
  }
 ]
