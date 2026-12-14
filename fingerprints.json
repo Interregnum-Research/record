@@ -366,6 +366,20 @@
     "scorecard.csv"
    ],
    "sha256": "6281b05c51c5676b33e45fb33f5d09858fe3df498557bc5ad0fefa952e604cf4"
+  },
+  {
+   "date": "2026-12-14",
+   "files": [
+    "calls.json",
+    "record.md",
+    "scorecard.csv"
+   ],
+   "sha256": "991e858147372656466a2015a270ff44cb634da879240f41ca2f219880f83aba"
   }
- ]
+ ],
+ "note": "One entry per run day. The 10 Dec entry was written to engine/fingerprints_2026-12-10 on 10 Dec and folded into this array on 11 Dec; the 11 Dec entry: calls.json unchanged (engine/calls v39, json.dumps indent 1, sort_keys, ensure_ascii False, trailing newline), record.md = engine/record v54 text with a trailing newline, scorecard.csv unchanged from 30 Nov.",
+ "pending_entries": [
+  "engine/fingerprints_2026-12-10"
+ ],
+ "pointer_note_2026-12-10": "The 10 Dec 2026 fingerprint (sha256 ef4c6728496738daa8e9e330f8e22d489af420f6ad44a7d7338470220429bee6) is held in engine/fingerprints_2026-12-10 as {entry}; it follows the 2026-12-09 entry and is to be folded into entries by the next run that resends the array. The public fingerprints.json carries it in order."
 }
