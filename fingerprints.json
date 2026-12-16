@@ -377,7 +377,16 @@
  },
  {
   "date": "2026-12-15",
-  "sha256": "94b4b142e0a07106fcbd8512d02653ea163335ae9d8dc37fca80153d539eac75",
+  "files": [
+   "calls.json",
+   "record.md",
+   "scorecard.csv"
+  ],
+  "sha256": "94b4b142e0a07106fcbd8512d02653ea163335ae9d8dc37fca80153d539eac75"
+ },
+ {
+  "date": "2026-12-16",
+  "sha256": "4de15090907a1e38771c24d909a447eba1a007c92ca9ebe0292e6a43377fb736",
   "files": [
    "calls.json",
    "record.md",
